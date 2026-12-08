@@ -29,7 +29,7 @@ h1{font-size:1.5rem;margin-bottom:6px;background:linear-gradient(135deg,#fdcb6e,
 .col-btn{background:#1e1e3a;border:2px solid #444;color:#fdcb6e;width:clamp(48px,12vw,68px);height:40px;border-radius:8px;font-weight:700;font-size:1rem;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .col-btn:active{background:#fdcb6e;color:#0f0f1a}
 </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180"
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594"
         crossorigin="anonymous"></script>
 </head>
 <body>
@@ -43,7 +43,7 @@ h1{font-size:1.5rem;margin-bottom:6px;background:linear-gradient(135deg,#fdcb6e,
 <div class="game-area">
   <div>Next: <span class="next-card" id="next">2</span></div>
   <div class="columns" id="cols"></div>
-  <div class="discard" id="discard" onclick="discardCard()">🗑️ Discard</div>
+  <div class="discard" id="discard" onclick="discardCard()">ðŸ—‘ï¸ Discard</div>
   <div class="col-btns" id="colbtns"></div>
 </div>
 <div class="msg" id="msg"></div>
@@ -88,7 +88,7 @@ function dropCard(colIdx){
         let v=col.pop()+col.pop();
         col.push(v);score+=v;merged=true;
         if(v>=2048){
-          document.getElementById('msg').textContent='🎉 You reached 2048!';
+          document.getElementById('msg').textContent='ðŸŽ‰ You reached 2048!';
         }
       }
     }

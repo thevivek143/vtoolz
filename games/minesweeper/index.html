@@ -17,7 +17,7 @@
         .cell.hidden:hover { background: #4a4a6c; }
         .cell.revealed { background: #252545; }
         .cell.mine { background: #e74c3c; }
-        .cell.flagged::after { content: '🚩'; }
+        .cell.flagged::after { content: 'ðŸš©'; }
         .c1 { color: #3b82f6; } .c2 { color: #4ecca3; } .c3 { color: #e74c3c; }
         .c4 { color: #6c5ce7; } .c5 { color: #ff9f43; } .c6 { color: #00cec9; }
         .c7 { color: #fff; } .c8 { color: #aaa; }
@@ -31,12 +31,12 @@
         .btn:hover { background: #5a4bd1; }
         #result { display: none; font-size: 22px; margin-bottom: 8px; }
     </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180"
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594"
         crossorigin="anonymous"></script>
 </head>
 <body>
     <div id="overlay">
-        <h1>💣 Minesweeper</h1>
+        <h1>ðŸ’£ Minesweeper</h1>
         <p id="result"></p>
         <p>Left click to reveal, right click / long press to flag</p>
         <button class="btn" id="startBtn">Play</button>
@@ -47,9 +47,9 @@
         <button data-d="hard">Hard</button>
     </div>
     <div id="header">
-        <span>💣 <span id="mines-left">10</span></span>
-        <span id="face" title="New Game">😊</span>
-        <span>⏱ <span id="timer">0</span></span>
+        <span>ðŸ’£ <span id="mines-left">10</span></span>
+        <span id="face" title="New Game">ðŸ˜Š</span>
+        <span>â± <span id="timer">0</span></span>
     </div>
     <div id="board"></div>
 
@@ -96,7 +96,7 @@
             clearInterval(timerID);
             timerEl.textContent = '0';
             minesLeftEl.textContent = config.mines;
-            faceEl.textContent = '😊';
+            faceEl.textContent = 'ðŸ˜Š';
 
             boardEl.style.gridTemplateColumns = `repeat(${config.cols}, var(--cell))`;
             boardEl.innerHTML = '';
@@ -164,9 +164,9 @@
             }
             if (grid[r][c] === -1) {
                 revealAll();
-                faceEl.textContent = '😵';
+                faceEl.textContent = 'ðŸ˜µ';
                 getCell(r, c).style.background = '#c0392b';
-                resultEl.textContent = '💥 You hit a mine!';
+                resultEl.textContent = 'ðŸ’¥ You hit a mine!';
                 resultEl.style.display = 'block';
                 resultEl.style.color = '#e74c3c';
                 gameOver = true;
@@ -212,7 +212,7 @@
                     if (grid[r][c] === -1) {
                         el.classList.remove('hidden');
                         el.classList.add('mine');
-                        el.textContent = '💣';
+                        el.textContent = 'ðŸ’£';
                     }
                 }
         }
@@ -225,8 +225,8 @@
             if (unrevealed === config.mines) {
                 gameOver = true;
                 clearInterval(timerID);
-                faceEl.textContent = '😎';
-                resultEl.textContent = '🎉 You win! Time: ' + seconds + 's';
+                faceEl.textContent = 'ðŸ˜Ž';
+                resultEl.textContent = 'ðŸŽ‰ You win! Time: ' + seconds + 's';
                 resultEl.style.display = 'block';
                 resultEl.style.color = '#4ecca3';
                 startBtn.textContent = 'Play Again';

@@ -30,7 +30,7 @@ h1{font-size:1.5rem;margin-bottom:8px;background:linear-gradient(135deg,#e17055,
 .msg.lose{color:#ff7675}
 .category{color:#888;font-size:.75rem;margin-bottom:12px}
 </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180"
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594"
         crossorigin="anonymous"></script>
 </head>
 <body>
@@ -45,9 +45,9 @@ h1{font-size:1.5rem;margin-bottom:8px;background:linear-gradient(135deg,#e17055,
 <div class="scrambled" id="scrambled"></div>
 <div class="answer" id="answer"></div>
 <div class="controls">
-  <button onclick="useHint()">💡 Hint</button>
-  <button onclick="clearAnswer()">🔄 Clear</button>
-  <button onclick="skipWord()">⏭ Skip</button>
+  <button onclick="useHint()">ðŸ’¡ Hint</button>
+  <button onclick="clearAnswer()">ðŸ”„ Clear</button>
+  <button onclick="skipWord()">â­ Skip</button>
 </div>
 <div class="msg" id="msg"></div>
 <script>
@@ -159,14 +159,14 @@ function checkAnswer(){
     document.getElementById('score').textContent=score;
     document.getElementById('streak').textContent=streak;
     document.getElementById('best').textContent=best;
-    document.getElementById('msg').textContent='✅ Correct!';
+    document.getElementById('msg').textContent='âœ… Correct!';
     document.getElementById('msg').className='msg win';
     setTimeout(newWord,1200);
   } else {
     slots.forEach(s=>s.classList.add('wrong'));
     streak=0;
     document.getElementById('streak').textContent=streak;
-    document.getElementById('msg').textContent='❌ Try again!';
+    document.getElementById('msg').textContent='âŒ Try again!';
     document.getElementById('msg').className='msg lose';
     setTimeout(()=>{
       slots.forEach(s=>s.classList.remove('wrong'));

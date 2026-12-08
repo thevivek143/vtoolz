@@ -159,7 +159,7 @@ $pageTemplate = @'
         .next-faq p { margin-bottom: 10px; }
     </style>
     <script src="../../js/utils/theme-preload.js"></script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180" crossorigin="anonymous"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594" crossorigin="anonymous"></script>
 </head>
 <body data-tool-id="__SLUG__" data-tool-name="__NAME__" data-tool-description="__DESC__" data-tool-category="__CAT_NAME__" data-tool-category-url="../../__CAT_URL__">
     <header>
@@ -232,7 +232,7 @@ $indexHtml = @'
     <link rel="stylesheet" href="../../css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <script src="../../js/utils/theme-preload.js"></script>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180" crossorigin="anonymous"></script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>

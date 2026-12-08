@@ -29,7 +29,7 @@
         .key.absent { background: #23233a; color: #555; }
         #stats { font-size: 13px; color: #888; margin-top: 6px; }
     </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180"
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594"
         crossorigin="anonymous"></script>
 </head>
 <body>
@@ -171,7 +171,7 @@
                 if (ri === 2) {
                     const del = document.createElement('button');
                     del.className = 'key wide';
-                    del.textContent = '⌫';
+                    del.textContent = 'âŒ«';
                     del.addEventListener('click', deleteLetter);
                     rowEl.appendChild(del);
                 }
@@ -257,7 +257,7 @@
             if (guess === target) {
                 gameOver = true;
                 const msgs = ['Genius!', 'Magnificent!', 'Impressive!', 'Splendid!', 'Great!', 'Phew!'];
-                setTimeout(() => showMessage('🎉 ' + msgs[guesses.length - 1]), 1200);
+                setTimeout(() => showMessage('ðŸŽ‰ ' + msgs[guesses.length - 1]), 1200);
                 updateStats(true);
             } else if (currentRow === 6) {
                 gameOver = true;

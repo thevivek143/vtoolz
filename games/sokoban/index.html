@@ -18,15 +18,15 @@ h1{font-size:1.6rem;margin-bottom:6px;background:linear-gradient(135deg,#00b894,
 .wall{background:#2d3436}
 .floor{background:#1a1a2e}
 .target{background:#1a2a2e;box-shadow:inset 0 0 8px #00b89433}
-.target::after{content:'◆';color:#00b89444;font-size:clamp(8px,2vw,12px)}
+.target::after{content:'â—†';color:#00b89444;font-size:clamp(8px,2vw,12px)}
 .box{background:linear-gradient(145deg,#e17055,#d35400);border-radius:6px;border:2px solid #c0392b}
-.box::after{content:'📦';font-size:clamp(14px,3.5vw,22px)}
+.box::after{content:'ðŸ“¦';font-size:clamp(14px,3.5vw,22px)}
 .box-on-target{background:linear-gradient(145deg,#00b894,#00a381);border:2px solid #00a381}
-.box-on-target::after{content:'✅';font-size:clamp(14px,3.5vw,22px)}
+.box-on-target::after{content:'âœ…';font-size:clamp(14px,3.5vw,22px)}
 .player{background:#1a1a2e}
-.player::after{content:'🧑';font-size:clamp(16px,4vw,26px)}
+.player::after{content:'ðŸ§‘';font-size:clamp(16px,4vw,26px)}
 .player-on-target{background:#1a2a2e}
-.player-on-target::after{content:'🧑';font-size:clamp(16px,4vw,26px)}
+.player-on-target::after{content:'ðŸ§‘';font-size:clamp(16px,4vw,26px)}
 .empty{background:#0a0a15}
 .dpad{display:grid;grid-template-columns:repeat(3,50px);grid-template-rows:repeat(3,50px);gap:4px;margin-top:12px}
 .dpad button{background:#1e1e3a;border:1px solid #444;color:#e0e0e0;border-radius:8px;cursor:pointer;font-size:1.2rem;display:flex;align-items:center;justify-content:center;transition:all .15s}
@@ -34,7 +34,7 @@ h1{font-size:1.6rem;margin-bottom:6px;background:linear-gradient(135deg,#00b894,
 .dpad .empty-btn{background:transparent;border:none;cursor:default}
 .level-info{font-size:.85rem;color:#888;margin-bottom:4px}
 </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180"
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594"
         crossorigin="anonymous"></script>
 </head>
 <body>
@@ -45,21 +45,21 @@ h1{font-size:1.6rem;margin-bottom:6px;background:linear-gradient(135deg,#00b894,
   <span>Pushes: <b id="pushes">0</b></span>
 </div>
 <div class="controls">
-  <button onclick="prevLevel()">◀ Prev</button>
-  <button onclick="resetLevel()">↺ Reset</button>
+  <button onclick="prevLevel()">â—€ Prev</button>
+  <button onclick="resetLevel()">â†º Reset</button>
   <button onclick="undoMove()">Undo</button>
-  <button onclick="nextLevel()">Next ▶</button>
+  <button onclick="nextLevel()">Next â–¶</button>
 </div>
 <div class="board" id="board"></div>
 <div class="dpad">
   <div class="empty-btn"></div>
-  <button onclick="move(-1,0)">▲</button>
+  <button onclick="move(-1,0)">â–²</button>
   <div class="empty-btn"></div>
-  <button onclick="move(0,-1)">◀</button>
-  <button onclick="resetLevel()">↺</button>
-  <button onclick="move(0,1)">▶</button>
+  <button onclick="move(0,-1)">â—€</button>
+  <button onclick="resetLevel()">â†º</button>
+  <button onclick="move(0,1)">â–¶</button>
   <div class="empty-btn"></div>
-  <button onclick="move(1,0)">▼</button>
+  <button onclick="move(1,0)">â–¼</button>
   <div class="empty-btn"></div>
 </div>
 <script>
@@ -240,8 +240,8 @@ function move(dr,dc){
   if(checkWin()){
     setTimeout(()=>{
       if(level<MAPS.length-1){
-        if(confirm('Level complete! 🎉 Next level?'))loadLevel(level+1);
-      } else alert('🎉 All levels completed! You are a Sokoban master!');
+        if(confirm('Level complete! ðŸŽ‰ Next level?'))loadLevel(level+1);
+      } else alert('ðŸŽ‰ All levels completed! You are a Sokoban master!');
     },200);
   }
 }

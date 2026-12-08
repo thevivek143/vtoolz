@@ -31,17 +31,17 @@ h1{font-size:1.4rem;margin-bottom:8px;background:linear-gradient(135deg,#e17055,
 .shop-item .cost{color:#fdcb6e;font-size:.8rem;font-weight:700}
 .shop-item .owned{color:#55efc4;font-size:.7rem}
 </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180"
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594"
         crossorigin="anonymous"></script>
 </head>
 <body>
 <h1>Cookie Clicker</h1>
 <div class="top">
-  <div class="s">🍪 <b id="cookies">0</b></div>
+  <div class="s">ðŸª <b id="cookies">0</b></div>
   <div class="s">Total: <b id="total">0</b></div>
 </div>
 <div class="cookie-area">
-  <div class="cookie" id="cookie" onclick="clickCookie(event)">🍪</div>
+  <div class="cookie" id="cookie" onclick="clickCookie(event)">ðŸª</div>
 </div>
 <div class="per-sec">Per second: <span id="cps">0</span> | Per click: <span id="cpc">1</span></div>
 <div class="shop" id="shop"></div>
@@ -49,14 +49,14 @@ h1{font-size:1.4rem;margin-bottom:8px;background:linear-gradient(135deg,#e17055,
 let cookies=0,totalCookies=0,cps=0,cpc=1;
 
 const UPGRADES=[
-  {id:'cursor',name:'Auto Cursor',icon:'👆',desc:'+0.1 cookies/sec',baseCost:15,cpsAdd:0.1,cpcAdd:0,owned:0,growth:1.15},
-  {id:'grandma',name:'Grandma',icon:'👵',desc:'+1 cookie/sec',baseCost:100,cpsAdd:1,cpcAdd:0,owned:0,growth:1.15},
-  {id:'farm',name:'Cookie Farm',icon:'🌾',desc:'+8 cookies/sec',baseCost:1100,cpsAdd:8,cpcAdd:0,owned:0,growth:1.15},
-  {id:'mine',name:'Cookie Mine',icon:'⛏️',desc:'+47 cookies/sec',baseCost:12000,cpsAdd:47,cpcAdd:0,owned:0,growth:1.15},
-  {id:'factory',name:'Factory',icon:'🏭',desc:'+260 cookies/sec',baseCost:130000,cpsAdd:260,cpcAdd:0,owned:0,growth:1.15},
-  {id:'click2x',name:'Double Click',icon:'✨',desc:'+1 per click',baseCost:50,cpsAdd:0,cpcAdd:1,owned:0,growth:1.5},
-  {id:'click5x',name:'Power Click',icon:'💥',desc:'+5 per click',baseCost:500,cpsAdd:0,cpcAdd:5,owned:0,growth:1.6},
-  {id:'bank',name:'Cookie Bank',icon:'🏦',desc:'+1400 cookies/sec',baseCost:1400000,cpsAdd:1400,cpcAdd:0,owned:0,growth:1.15}
+  {id:'cursor',name:'Auto Cursor',icon:'ðŸ‘†',desc:'+0.1 cookies/sec',baseCost:15,cpsAdd:0.1,cpcAdd:0,owned:0,growth:1.15},
+  {id:'grandma',name:'Grandma',icon:'ðŸ‘µ',desc:'+1 cookie/sec',baseCost:100,cpsAdd:1,cpcAdd:0,owned:0,growth:1.15},
+  {id:'farm',name:'Cookie Farm',icon:'ðŸŒ¾',desc:'+8 cookies/sec',baseCost:1100,cpsAdd:8,cpcAdd:0,owned:0,growth:1.15},
+  {id:'mine',name:'Cookie Mine',icon:'â›ï¸',desc:'+47 cookies/sec',baseCost:12000,cpsAdd:47,cpcAdd:0,owned:0,growth:1.15},
+  {id:'factory',name:'Factory',icon:'ðŸ­',desc:'+260 cookies/sec',baseCost:130000,cpsAdd:260,cpcAdd:0,owned:0,growth:1.15},
+  {id:'click2x',name:'Double Click',icon:'âœ¨',desc:'+1 per click',baseCost:50,cpsAdd:0,cpcAdd:1,owned:0,growth:1.5},
+  {id:'click5x',name:'Power Click',icon:'ðŸ’¥',desc:'+5 per click',baseCost:500,cpsAdd:0,cpcAdd:5,owned:0,growth:1.6},
+  {id:'bank',name:'Cookie Bank',icon:'ðŸ¦',desc:'+1400 cookies/sec',baseCost:1400000,cpsAdd:1400,cpcAdd:0,owned:0,growth:1.15}
 ];
 
 function getCost(upg){return Math.floor(upg.baseCost*Math.pow(upg.growth,upg.owned))}
@@ -106,7 +106,7 @@ function renderShop(){
     let cost=getCost(upg);
     const d=document.createElement('div');d.className='shop-item';
     if(cookies<cost)d.classList.add('locked');
-    d.innerHTML=`<div class="icon">${upg.icon}</div><div class="info"><div class="name">${upg.name}</div><div class="desc">${upg.desc}</div><div class="cost">🍪 ${formatNum(cost)}</div></div><div class="owned">x${upg.owned}</div>`;
+    d.innerHTML=`<div class="icon">${upg.icon}</div><div class="info"><div class="name">${upg.name}</div><div class="desc">${upg.desc}</div><div class="cost">ðŸª ${formatNum(cost)}</div></div><div class="owned">x${upg.owned}</div>`;
     d.onclick=()=>buyUpgrade(i);
     el.appendChild(d);
   });

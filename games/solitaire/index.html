@@ -38,12 +38,12 @@ body{background:#0b3d0b;color:#e0e0e0;font-family:'Segoe UI',Arial,sans-serif;mi
 .modal-content p{color:#cfc;margin-bottom:16px}
 .modal-content button{background:#2a8a2a;color:#fff;border:none;padding:10px 24px;border-radius:8px;cursor:pointer;font-size:1rem}
 </style>
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1683164345425180"
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2001808182923594"
         crossorigin="anonymous"></script>
 </head>
 <body>
 <div class="top-bar">
-  <h1>♠ Solitaire</h1>
+  <h1>â™  Solitaire</h1>
   <div class="info">
     <span>Moves: <b id="moves">0</b></span> &nbsp;
     <span>Time: <b id="timer">00:00</b></span>
@@ -56,14 +56,14 @@ body{background:#0b3d0b;color:#e0e0e0;font-family:'Segoe UI',Arial,sans-serif;mi
 <div class="game" id="game"></div>
 <div class="modal" id="modal">
   <div class="modal-content">
-    <h2>🎉 You Win!</h2>
+    <h2>ðŸŽ‰ You Win!</h2>
     <p id="modal-msg"></p>
     <button onclick="document.getElementById('modal').classList.remove('show');newGame()">Play Again</button>
   </div>
 </div>
 <script>
-const SUITS=['♠','♥','♦','♣'],RANKS=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
-const RED=['♥','♦'];
+const SUITS=['â™ ','â™¥','â™¦','â™£'],RANKS=['A','2','3','4','5','6','7','8','9','10','J','Q','K'];
+const RED=['â™¥','â™¦'];
 let stock=[],waste=[],foundations=[[],[],[],[]],tableau=[[],[],[],[],[],[],[]];
 let selected=null,moveCount=0,seconds=0,timerInterval,history=[];
 const CW=Math.min(Math.floor(window.innerWidth*.12),85);
@@ -109,7 +109,7 @@ function render(){
   } else {
     ph.style.cursor='pointer';
     ph.addEventListener('click',recycleWaste);
-    ph.innerHTML='<span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:24px;color:#2a6a2a">↺</span>';
+    ph.innerHTML='<span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:24px;color:#2a6a2a">â†º</span>';
   }
   stockDiv.appendChild(stockPile);
   // Waste
